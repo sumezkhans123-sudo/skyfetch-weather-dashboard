@@ -163,3 +163,35 @@ h1 {
 .forecast-card:hover {
     transform: translateY(-5px);
 }
+.recent-searches-section {
+    margin: 15px 0;
+    display: none;
+}
+
+#recent-searches-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.recent-search-btn {
+    padding: 6px 12px;
+    border-radius: 20px;
+    border: none;
+    background: #eee;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.recent-search-btn:hover {
+    background: #667eea;
+    color: white;
+}
+
+.clear-history-btn {
+    font-size: 0.8rem;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    color: #c0392b;
+}
