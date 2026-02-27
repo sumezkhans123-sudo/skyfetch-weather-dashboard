@@ -145,3 +145,21 @@ h1 {
     from { transform: rotate(0deg); }
     to { transform: rotate(360deg); }
 }
+.forecast-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.forecast-card {
+    background: #f5f7ff;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.forecast-card:hover {
+    transform: translateY(-5px);
+}
